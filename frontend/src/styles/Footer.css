@@ -1,0 +1,22 @@
+.footer-logo {
+  height: 40px;
+}
+
+.footer-link {
+  color: #d1d1d1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  color: #ffc107;
+}
+
+.footer-social {
+  color: #d1d1d1;
+  transition: color 0.3s ease;
+}
+
+.footer-social:hover {
+  color: #ffc107;
+}

@@ -1,0 +1,104 @@
+/* Background and general styling */
+.about-container {
+  background: #faf7f2;
+  padding: 100px 20px; /* Rritje e padding për më shumë hapësirë */
+  font-family: 'Poppins', sans-serif; /* Font më elegant */
+}
+
+/* Header section */
+.about-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px;
+  margin: auto;
+  gap: 60px; /* Më shumë hapësirë mes imazhit dhe tekstit */
+  padding-top: 40px;
+}
+
+/* Image styling */
+.about-image img {
+  max-width: 350px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Text section */
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h1 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 20px; /* Hapësirë poshtë titullit */
+}
+
+.about-text p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.8;
+}
+
+.highlight {
+  color: #c9a136;
+  font-weight: 700;
+}
+
+/* Features section */
+.about-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px; /* Më shumë hapësirë mes kartave */
+  max-width: 1200px;
+  margin: 80px auto 0;
+  text-align: center;
+}
+
+/* Feature cards */
+.feature-card {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 2px 2px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: scale(1.05);
+  box-shadow: 4px 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Feature icons */
+.feature-icon {
+  font-size: 40px;
+  color: #c9a136;
+  margin-bottom: 15px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-image img {
+    max-width: 250px;
+  }
+
+  .about-text h1 {
+    font-size: 32px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+
+  .about-features {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+}

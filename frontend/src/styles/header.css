@@ -1,0 +1,39 @@
+.custom-navbar {
+  background: #111;
+  padding: 15px 0;
+  transition: all 0.3s ease-in-out;
+  height: 80px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.custom-navbar.scrolled {
+  height: 70px;
+  background: #000;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.custom-navbar .brand-name {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #f5b041;
+}
+
+.custom-navbar .highlight {
+  color: #fff;
+}
+
+.logo {
+  height: 50px;
+  width: auto;
+  transition: height 0.3s ease-in-out;
+}
+
+.custom-navbar.scrolled .logo {
+  height: 40px;
+}
+
+@media (max-width: 768px) {
+  .logo {
+    height: 45px;
+  }
+}
